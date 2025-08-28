@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gamers Unite — Home</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Gamers Unite — a site by a 12-year-old maker who loves gaming. Tips, glitches, ideas, and help for players." />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html" aria-label="Gamers Unite Home">
+        <i class="fa-solid fa-laptop-code"></i>
+        <span>Gamers Unite</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" />
+      <label class="hamburger" for="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+      </label>
+
+      <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="play.html">What You Can Play</a>
+        <a href="glitches.html">Glitches</a>
+        <a href="help.html">Help</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Welcome, Player!</span>
+          <h1>Level up with <span class="badge"><i class="fa-solid fa-bolt"></i> Gamers Unite</span></h1>
+          <p class="lead">
+            I’m a 12-year-old maker who loves gaming. This site is where I share
+            beginner-friendly tips, funny glitches, ideas to play solo or with friends,
+            and help when you’re stuck on a tough level.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="play.html"><i class="fa-solid fa-gamepad"></i> What you can play</a>
+            <a class="btn btn-ghost" href="help.html"><i class="fa-solid fa-life-ring"></i> Get help</a>
+          </div>
+        </div>
+        <div>
+          <div class="grid">
+            <article class="card">
+              <i class="fa-solid fa-user-ninja"></i>
+              <h3>About Me</h3>
+              <p>A short story about how I started gaming and got better.</p>
+              <p><a href="about.html">Read more →</a></p>
+            </article>
+            <article class="card">
+              <i class="fa-solid fa-people-group"></i>
+              <h3>What You Can Play</h3>
+              <p>Game ideas for solo play and with friends.</p>
+              <p><a href="play.html">Explore ideas →</a></p>
+            </article>
+            <article class="card">
+              <i class="fa-solid fa-bug"></i>
+              <h3>Glitches</h3>
+              <p>Funny in-game moments to surprise your friends.</p>
+              <p><a href="glitches.html">See glitches →</a></p>
+            </article>
+            <article class="card">
+              <i class="fa-solid fa-headset"></i>
+              <h3>Help</h3>
+              <p>Stuck on a level? I’ll guide you through it.</p>
+              <p><a href="help.html">Get help →</a></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>What’s inside</h2>
+        <p class="sub">Everything is designed to be readable, friendly, and fun—on phone or desktop.</p>
+        <div class="grid">
+          <div class="card">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h3>Mobile-first</h3>
+            <p>Looks great on small screens with a hamburger menu.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <h3>Subtle Animations</h3>
+            <p>Gentle hover effects that don’t distract from content.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-shield"></i>
+            <h3>High Contrast</h3>
+            <p>Neon green on near-black for easy reading and style.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© <span id="year"></span> Gamers Unite</div>
+      <div class="socials">
+        <!-- Replace # with your links -->
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i> YouTube</a>
+        <a href="#" aria-label="Twitch"><i class="fa-brands fa-twitch"></i> Twitch</a>
+        <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i> Discord</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // tiny enhancement: current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

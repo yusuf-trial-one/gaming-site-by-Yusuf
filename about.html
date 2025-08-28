@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me — Gamers Unite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><i class="fa-solid fa-laptop-code"></i><span>Gamers Unite</span></a>
+      <input type="checkbox" id="nav-toggle"><label class="hamburger" for="nav-toggle"><span></span></label>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About Me</a>
+        <a href="play.html">What You Can Play</a>
+        <a href="glitches.html">Glitches</a>
+        <a href="help.html">Help</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="sub">A short story about starting gaming and getting better.</p>
+
+      <!-- Replace the text below with your own story -->
+      <div class="card" style="grid-column: span 12;">
+        <p>
+          <!-- Your story goes here. Example placeholder: -->
+          I started gaming when I was 7, watching my cousins play adventure games.
+          At first I could barely finish the tutorial, but I kept trying. I learned
+          to change settings, practice movement, and try again without giving up.
+          Now I help friends beat hard levels and find secrets!
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Gamers Unite</div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

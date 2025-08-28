@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Help — Gamers Unite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><i class="fa-solid fa-laptop-code"></i><span>Gamers Unite</span></a>
+      <input type="checkbox" id="nav-toggle"><label class="hamburger" for="nav-toggle"><span></span></label>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="play.html">What You Can Play</a>
+        <a href="glitches.html">Glitches</a>
+        <a class="active" href="help.html">Help</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>Need Help?</h2>
+      <p class="sub">Tell me the game, the level/stage, and what’s blocking you. I’ll share steps to beat it.</p>
+
+      <!-- Replace with your own advice sections -->
+      <div class="grid">
+        <article class="card" style="grid-column: span 12;">
+          <i class="fa-solid fa-compass"></i>
+          <h3>Common Tips</h3>
+          <p><!-- Add notes -->Adjust difficulty, check controls, try training modes, and watch enemy patterns.</p>
+        </article>
+        <article class="card" style="grid-column: span 12;">
+          <i class="fa-solid fa-list-check"></i>
+          <h3>Checklist</h3>
+          <p><!-- Add notes -->Gear upgrades? Map shortcuts? Resource farming spots?</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Gamers Unite</div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

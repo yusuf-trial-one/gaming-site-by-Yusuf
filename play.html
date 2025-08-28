@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>What You Can Play — Gamers Unite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><i class="fa-solid fa-laptop-code"></i><span>Gamers Unite</span></a>
+      <input type="checkbox" id="nav-toggle"><label class="hamburger" for="nav-toggle"><span></span></label>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a class="active" href="play.html">What You Can Play</a>
+        <a href="glitches.html">Glitches</a>
+        <a href="help.html">Help</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>What You Can Play</h2>
+      <p class="sub">Ideas for different games and activities to play solo or with friends.</p>
+
+      <!-- Replace card content with your own game ideas -->
+      <div class="grid">
+        <article class="card">
+          <i class="fa-solid fa-user-astronaut"></i>
+          <h3>Solo Adventures</h3>
+          <p><!-- Add ideas here -->Explore story modes, speed-runs, or collect-all challenges.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-people-arrows"></i>
+          <h3>Co-op Fun</h3>
+          <p><!-- Add ideas here -->Team up for puzzles, boss fights, and shared builds.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-swords"></i>
+          <h3>Versus Matches</h3>
+          <p><!-- Add ideas here -->Friendly tournaments, 1v1 duels, or mini-games.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-brain"></i>
+          <h3>Creative Modes</h3>
+          <p><!-- Add ideas here -->Build maps, invent rules, or try no-HUD challenges.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-mountain-sun"></i>
+          <h3>Sandbox Experiments</h3>
+          <p><!-- Add ideas here -->Physics fun, custom mods, or survival bases.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-stopwatch"></i>
+          <h3>Time Trials</h3>
+          <p><!-- Add ideas here -->Race your PBs and set ghost runs for friends.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Gamers Unite</div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

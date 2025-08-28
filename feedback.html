@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feedback — Gamers Unite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><i class="fa-solid fa-laptop-code"></i><span>Gamers Unite</span></a>
+      <input type="checkbox" id="nav-toggle"><label class="hamburger" for="nav-toggle"><span></span></label>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="play.html">What You Can Play</a>
+        <a href="glitches.html">Glitches</a>
+        <a href="help.html">Help</a>
+        <a class="active" href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>Feedback</h2>
+      <p class="sub">Got ideas or questions? Send me a message.</p>
+
+      <!-- This form uses the user's email app with `mailto:` -->
+      <!-- Replace YOU@EXAMPLE.COM with your real address -->
+      <form action="mailto:YOU@EXAMPLE.COM" method="POST" enctype="text/plain">
+        <div>
+          <label for="name">Your Name</label>
+          <input class="input" type="text" id="name" name="Name" placeholder="Player One" required />
+        </div>
+        <div>
+          <label for="email">Your Email</label>
+          <input class="input" type="email" id="email" name="Email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="Message" rows="6" placeholder="Write your feedback here..." required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">
+          <i class="fa-solid fa-paper-plane"></i> Send Feedback
+        </button>
+        <small class="helper">
+          Tip: Submitting opens your default email app with the details filled in. If nothing opens, use
+          <a href="mailto:YOU@EXAMPLE.COM?subject=Gamers%20Unite%20Feedback">this direct email link</a>.
+        </small>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Gamers Unite</div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
